@@ -1,0 +1,40 @@
+*{
+     margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+    font-family: "Host Grotesk", sans-serif;
+}
+
+.hero-container{
+    background-image: url('../images/Background\ .png');
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding-left: 20px;
+     margin: 20px;
+     background-size: cover;
+     border-radius: 0px 0px 15px 15px;
+     flex-wrap: wrap;
+}
+
+.hero-heading{
+    color: white;
+    font-size: 50px;
+}
+
+.hero-para{
+    color: white;
+    width: 350px;
+    font-weight: 100;
+    font-size: 15px;
+}
+
+.hero-b{
+    margin-top: 40px;
+}
+
+.hero-b button{
+    padding: 10px 30px;
+}
+

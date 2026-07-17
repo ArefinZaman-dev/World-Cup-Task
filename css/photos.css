@@ -1,0 +1,40 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+    font-family: "Host Grotesk", sans-serif;
+}
+
+.photos-section{
+    margin: 100px;
+}
+
+.city-heading{
+    text-align: center;
+    margin-bottom: 40px;
+    font-size: 50px;
+}
+
+.photos-container{
+    display: grid;
+    grid-template-columns: repeat(2,1fr);
+    grid-template-rows: repeat(4,1fr);
+    justify-content: space-between;
+    gap: 20px;
+}
+
+.common-h2{
+    font-size: 30px;
+    font-weight: 600;
+    margin-bottom: 10px;
+}
+
+.common-p{
+    margin-bottom: 10px;
+}
+
+.photos-btn{
+    display: flex;
+    justify-content: center;
+    margin-top: 20px;
+}
